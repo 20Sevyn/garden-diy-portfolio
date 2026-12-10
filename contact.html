@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+Student Name: Naomi Anthony
+File Name: contact.html
+Date:12/09/2026
+--> 
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <title>Contact Us | My Garden &amp; DIY Journey</title>
+    <meta name="description" content="Get in touch with questions about gardening, DIY tutorials, or creative collaborations.">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+    	<h1>Naomi Anthony</h1>
+    	<figure>
+    		<img class="banner" src="images/banner1.png" alt="Garden Banner">  
+		<figcaption>Cultivating Creativity <br>My Garden and DIY Journey</figcaption>
+    	</figure>
+    </header>
+
+    <nav>
+      <a class="menu-icon" onclick="hamburger()">&#9776;</a>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+    	<li><a href="blog.html">Garden Blog</a></li>  
+    	<li><a href="projects.html">DIY Projects</a></li>
+    	<li><a href="about.html">About Me</a></li> 
+        <li>Contact Us</li> 
+      </ul>
+    </nav>
+
+    <!-- Use the main area to add the main content to the webpage -->
+         <main>
+      <h2>Contact Us</h2>
+      <p>For questions, comments, or collaborations, please feel free to reach out using the form or contact details below.</p>
+
+      <div class="home-grid">
+        <!-- Left Card: Contact Form (6 Form Elements) -->
+        <section class="card">
+          <h3>Send a Message</h3>
+          <form class="contact-form" action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="topic">Inquiry Topic:</label>
+            <select id="topic" name="topic">
+              <option value="general">General Question</option>
+              <option value="seed-starting">Seed Starting &amp; Plants</option>
+              <option value="diy-build">DIY Garden Projects</option>
+              <option value="collaboration">Collaboration</option>
+            </select>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Share your thoughts or questions..." required></textarea>
+
+            <div class="checkbox-group">
+              <input type="checkbox" id="updates" name="updates" value="yes">
+              <label for="updates">Notify me when new DIY project guides are posted</label>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </section>
+
+        <!-- Right Card: Direct Info & Map -->
+        <section class="card">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li><b>Email:</b> <a href="mailto:nanthony@student.dcccd.edu">nanthony@student.dcccd.edu</a></li>
+            <li><b>Campus:</b> 1601 Botham Jean Blvd., Dallas, TX 75215</li>
+          </ul>
+
+          <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3354.975350262545!2d-96.79677562386344!3d32.76638858452825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e99022de5d895%3A0xf6197084d7993cd2!2s1601%20Botham%20Jean%20Blvd%2C%20Dallas%2C%20TX%2075215!5e0!3m2!1sen!2sus!4v1795318194495!5m2!1sen!2sus" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Campus Location Map"></iframe>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+    <p class="social">
+        <a href="https://pinterest.com" target="_blank"><img src="images/pinterest-logo.svg" alt="Pinterest logo"></a>
+        <a href="https://instagram.com" target="_blank"><img src="images/instagram-logo.svg" alt="Instagram logo"></a>
+        <a href="https://youtube.com" target="_blank"><img src="images/youtube-logo.svg" alt="YouTube logo"></a>
+    </p>
+    <p><a href="index.html">Portfolio Home</a> | <a href="mailto:nanthony@student.dcccd.edu">Email Me</a> | &copy; Copyright 2026. All Rights Reserved.</p>
+</footer>
+ 
+
+<script src="scripts/script.js"></script>
+</body>
+</html>
